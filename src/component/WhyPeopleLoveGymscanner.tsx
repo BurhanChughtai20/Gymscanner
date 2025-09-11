@@ -71,22 +71,22 @@ const FeatureItem: React.FC<FeatureItemProps> = ({ icon, title, description, del
 const WhyPeopleLoveGymscanner = () => {
   const features = [
     {
-      icon: <img src="/src/assets/logo1.svg" />,
+      icon: <img src="/public/logo1.svg" />,
       title: "Worldwide Access",
       description: "Find gyms and trainers in 100+ cities"
     },
     {
-      icon: <img src="/src/assets/logo2.svg" />,
+      icon: <img src="/public/logo2.svg" />,
       title: "No Membership Required",
       description: "Pay-per-session, No contracts, ever."
     },
     {
-      icon: <img src="/src/assets/logo3.svg" />,
+      icon: <img src="/public/logo3.svg" />,
       title: "Verified Trainers & Gyms",
       description: "Curated professionals, rated by real users"
     },
     {
-      icon: <img src="/src/assets/logo4.svg" />,
+      icon: <img src="/public/logo4.svg" />,
       title: "Instant Booking",
       description: "Book in minutes, with real-time availability"
     }
@@ -106,9 +106,9 @@ const WhyPeopleLoveGymscanner = () => {
           <div className={imageWrapperVariants()}> 
              <div className="basis-1/2">
   <div className="max-w-md container mx-auto">
-    <img className="w-full opacity-100" src="/src/assets/vector.svg" alt="Empty Hoodie"/>
+    <img className="w-full opacity-100" src="/vector.svg" alt="Empty Hoodie"/>
     <div className="place-items-center">
-      <img className="w-2/3 absolute top-[-1rem] right 1/4 place-items-center h-[30rem] opacity-70 " src="/src/assets/bodyBuilder.png" alt="Picked NFT to Print"/>
+      <img className="w-2/3 absolute top-[-1rem] right 1/4 place-items-center h-[30rem] opacity-70 " src="/bodyBuilder.png" alt="Picked NFT to Print"/>
     </div>
   </div>
 </div>

@@ -74,17 +74,17 @@ const StepCard: React.FC<StepCardProps> = ({ icon, title, description }) => {
 const HowGymscannerWorks: React.FC = () => {
   const steps = [
     {
-      icon: <img src="/src/assets/icon1.svg" className={iconVariants()} />,
+      icon: <img src="/icon1.svg" className={iconVariants()} />,
       title: 'Search Anywhere',
       description: 'Enter your location, date, and training type',
     },
     {
-      icon: <img src="/src/assets/icon2.svg" className={iconVariants()} />,
+      icon: <img src="/icon2.svg" className={iconVariants()} />,
       title: 'Compare & Choose',
       description: 'View top-rated gyms and trainers near you',
     },
     {
-      icon: <img src="/src/assets/icon3.svg" className={iconVariants()} />,
+      icon: <img src="/icon3.svg" className={iconVariants()} />,
       title: 'Book Instantly',
       description: 'Reserve and pay securely — no commitment',
     },
