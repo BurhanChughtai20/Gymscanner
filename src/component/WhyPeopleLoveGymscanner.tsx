@@ -71,22 +71,22 @@ const FeatureItem: React.FC<FeatureItemProps> = ({ icon, title, description, del
 const WhyPeopleLoveGymscanner = () => {
   const features = [
     {
-      icon: <img src="/public/logo1.svg" />,
+      icon: <img src="/public/logo-1.svg" />,
       title: "Worldwide Access",
       description: "Find gyms and trainers in 100+ cities"
     },
     {
-      icon: <img src="/public/logo2.svg" />,
+      icon: <img src="/public/logo-2.svg" />,
       title: "No Membership Required",
       description: "Pay-per-session, No contracts, ever."
     },
     {
-      icon: <img src="/public/logo3.svg" />,
+      icon: <img src="/public/logo-3.svg" />,
       title: "Verified Trainers & Gyms",
       description: "Curated professionals, rated by real users"
     },
     {
-      icon: <img src="/public/logo4.svg" />,
+      icon: <img src="/public/logo-4.svg" />,
       title: "Instant Booking",
       description: "Book in minutes, with real-time availability"
     }
